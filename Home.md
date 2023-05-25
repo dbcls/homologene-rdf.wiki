@@ -3,9 +3,12 @@ Add group properties
 * `dct:identifier`
 * `rdfs:label`
 
+URI
+* `homologene:` `http://identifiers.org/homologene/`
+
 ### 2023-03-31
 Use standardized ontologies
 * `orth:taxon` -> `obo:RO_0002162` (in taxon)
 * `orth:protein` -> `sio:SIO_010078` (encodes)
-* `homologene: http://identifiers.org/homologene/`
-* `taxonomy: http://identifiers.org/taxonomy/`
+* `homologene:` `https://identifiers.org/homologene/`
+* `taxonomy:` `http://identifiers.org/taxonomy/`
