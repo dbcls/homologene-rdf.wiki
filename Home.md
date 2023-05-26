@@ -14,7 +14,7 @@ Use standardized ontologies
 Modify URI namespace
 * `homologene:` `https://identifiers.org/homologene/`
 
-Modify prefix
+Modify URI prefix
 * `taxonomy:` `http://identifiers.org/taxonomy/`
 
 ### Old URIs
