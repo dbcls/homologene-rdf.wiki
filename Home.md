@@ -14,3 +14,10 @@ Use standardized ontologies
 URIs
 * `homologene:` `https://identifiers.org/homologene/`
 * `taxonomy:` `http://identifiers.org/taxonomy/`
+
+### Old URIs
+* `orthordf:` `http://purl.org/net/orthordf/`
+* `orthordf:taxid`
+* `orthordf:refseq`
+* `group:` `http://purl.org/net/orthordf/homologene/group/`
+* `group:` `http://purl.org/orthordf/homologene/group/`
