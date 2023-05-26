@@ -3,7 +3,7 @@ Add group properties
 * `dct:identifier`
 * `rdfs:label`
 
-Fix URI
+Fix URI prefix
 * `homologene:` `http://identifiers.org/homologene/`
 
 ### 2023-03-31
