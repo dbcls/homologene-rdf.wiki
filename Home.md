@@ -17,7 +17,7 @@ Modify URI namespace
 Modify prefix
 * `taxonomy:` `http://identifiers.org/taxonomy/`
 
-### Old URI candidates
+### Old URIs
 * `orthordf:` `http://purl.org/net/orthordf/`
   * `orthordf:taxid`
   * `orthordf:refseq`
