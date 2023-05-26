@@ -3,7 +3,7 @@ Add group properties
 * `dct:identifier`
 * `rdfs:label`
 
-Fix URI prefix
+Fix URI namespace
 * `homologene:` `http://identifiers.org/homologene/`
 
 ### 2023-03-31
@@ -11,8 +11,10 @@ Use standardized ontologies
 * `orth:taxon` -> `obo:RO_0002162` (in taxon)
 * `orth:protein` -> `sio:SIO_010078` (encodes)
 
-Modify URI prefix
+Modify URI namespace
 * `homologene:` `https://identifiers.org/homologene/`
+
+Modify prefix
 * `taxonomy:` `http://identifiers.org/taxonomy/`
 
 ### Old URI candidates
