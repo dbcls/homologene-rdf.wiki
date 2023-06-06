@@ -1,4 +1,6 @@
-* `in taxon`
+* `in taxon`をどうするか
+* SPARQListを更新してRDFポータルを利用するようにできるか
+  * branchのRDFを使わないようにして書き換えるか
 
 ### 2023-05-17
 Add group properties
