@@ -4,7 +4,7 @@
 * humanのgene_infoがあれば、unclassifiedというカテゴリも作れるはず。
   * protein-codingに絞ればよい?
   * HomoloGeneのときにはあったけど、なくなってしまったGene IDはどうする? =>omitでよいか
-  * HomoloGeneにあるけど、protein-codingでない遺伝子はどうする =>omitでよいか
+  * HomoloGeneにあるけど、protein-codingでない遺伝子はどうする? =>omitでよいか
 * TogoDXのメタスタンザとして、オーソログの詳細情報?
 
 ### 2023-05-17
