@@ -1,6 +1,7 @@
 * `in taxon`をどうするか
 * RDFポータルを使うようにSPARQListを更新するか
   * branchのRDFを使わないようにして書き換えるか
+* TogoDXのメタスタンザとして、オーソログの詳細情報?
 
 ### 2023-05-17
 Add group properties
