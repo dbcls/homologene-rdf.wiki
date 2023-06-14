@@ -1,6 +1,10 @@
 * `in taxon`をどうするか
 * RDFポータルを使うようにSPARQListを更新するか
   * branchのRDFを使わないようにして書き換えるか
+* humanのgene_infoがあれば、unclassifiedというカテゴリも作れるはず。
+  * protein-codingに絞ればよい?
+  * HomoloGeneのときにはあったけど、なくなってしまったGene IDはどうする? =>omitでよいか
+  * HomoloGeneにあるけど、protein-codingでない遺伝子はどうする =>omitでよいか
 * TogoDXのメタスタンザとして、オーソログの詳細情報?
 
 ### 2023-05-17
