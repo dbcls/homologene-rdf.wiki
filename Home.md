@@ -26,6 +26,41 @@ Modify URI namespace
 Modify URI prefix
 * `taxonomy:` `http://identifiers.org/taxonomy/`
 
+`metadata.yaml`
+```
+title: HomoloGene RDF
+website: https://www.ncbi.nlm.nih.gov/homologene/
+description: HomoloGene RDF is a translation of NCBI HomoloGene data into RDF.
+tags: [Genome] [Gene] [Phylogeny/Classification]
+provider: National Center for Biotechnology Information
+creators:
+  - name: Hirokazu Chiba
+    affiliation: Database Center for Life Science
+version: release_20230301
+issued: 2023-03-01
+license:
+  - name: https://www.ncbi.nlm.nih.gov/home/about/policies/
+  - url: https://www.ncbi.nlm.nih.gov/home/about/policies/
+  - credit: Source: U.S. National Library of Medicine.
+```
+`metadata_ja.yaml`
+```
+title: HomoloGene RDF
+website: https://www.ncbi.nlm.nih.gov/homologene/
+description: HomoloGene RDFは、NCBI HomoloGeneのデータをRDFに変換したものです。
+tags: [Genome] [Gene] [Phylogeny/Classification]
+provider: National Center for Biotechnology Information
+creators:
+  - name: 千葉 啓和
+    affiliation: ライフサイエンス統合データベースセンター
+version: release_20230301
+issued: 2023-03-01
+license:
+  - name: https://www.ncbi.nlm.nih.gov/home/about/policies/
+  - url: https://www.ncbi.nlm.nih.gov/home/about/policies/
+  - credit: Source: U.S. National Library of Medicine.
+```
+
 ### Old URIs
 * `orthordf:` `http://purl.org/net/orthordf/`
   * `orthordf:taxid`
