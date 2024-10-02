@@ -8,11 +8,12 @@
 * TogoDXのメタスタンザとして、オーソログの詳細情報?
 
 ### 2024-02-01
-**NOTICE:**
-
+**README**
+```
+NOTICE:
 The HomoloGene website has been retired, replaced by the NCBI Orthologs site.
-
 For more details, see:
+```
 * https://ncbiinsights.ncbi.nlm.nih.gov/2024/01/30/homologene-redirects-ncbi-datasets-gene/
 * https://ncbiinsights.ncbi.nlm.nih.gov/2023/03/16/homologene-datasets/
 
