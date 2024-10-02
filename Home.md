@@ -7,8 +7,7 @@
   * HomoloGeneにあるけど、protein-codingでない遺伝子はどうする? =>omitでよいか
 * TogoDXのメタスタンザとして、オーソログの詳細情報?
 
-### 2024-02-01
-**README**
+### 2024-02-01 README
 ```
 NOTICE:
 The HomoloGene website has been retired, replaced by the NCBI Orthologs site.
