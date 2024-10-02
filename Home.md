@@ -7,6 +7,22 @@
   * HomoloGeneにあるけど、protein-codingでない遺伝子はどうする? =>omitでよいか
 * TogoDXのメタスタンザとして、オーソログの詳細情報?
 
+### 2024-02-01
+**NOTICE:**
+
+The HomoloGene website has been retired, replaced by the NCBI Orthologs site.
+
+For more details, see:
+* https://ncbiinsights.ncbi.nlm.nih.gov/2024/01/30/homologene-redirects-ncbi-datasets-gene/
+* https://ncbiinsights.ncbi.nlm.nih.gov/2023/03/16/homologene-datasets/
+
+```
+The historical data has been retained on FTP for archival purposes only. The last
+HomoloGene build (build 68) was produced in 2014, and is no longer aligned with
+current data in NCBI RefSeq and Gene, so we recommend using the newer orthologs
+dataset. Please send questions to: info@ncbi.nlm.nih.gov
+```
+
 ### 2023-05-17
 Add group properties
 * `dct:identifier`
