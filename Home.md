@@ -31,6 +31,9 @@ Add group properties
 Fix URI namespace
 * `homologene:` `http://identifiers.org/homologene/`
 
+RDF-config
+* `rdf-config/` directory was merged into `dbcls/rdf-config` repository.
+
 ### 2023-03-31
 Use standardized ontologies
 * `orth:taxon` -> `obo:RO_0002162` (in taxon)
