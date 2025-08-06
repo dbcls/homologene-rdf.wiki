@@ -1,7 +1,7 @@
 **エンドポイント** https://rdfportal.org/primary/sparql
 
 **クエリ例** :
-ヒトの遺伝子(NCBI Gene 217, 128)に対応する、マウスのオーソログ遺伝子を取得する
+ヒトの遺伝子(NCBI Gene 217, 128)に対する、マウスのオーソログ遺伝子を取得する
 
 ```sparql
 PREFIX taxid: <http://identifiers.org/taxonomy/>
