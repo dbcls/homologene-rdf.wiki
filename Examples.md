@@ -1,4 +1,7 @@
-https://rdfportal.org/primary/sparql
+**エンドポイント** https://rdfportal.org/primary/sparql
+
+**クエリ例** :
+ヒトの遺伝子(NCBI Gene 128, 217)を、マウスのオーソログ遺伝子にマッピングする
 
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -17,3 +20,8 @@ WHERE {
       rdfs:label ?mouse_symbol .
 }
 ```
+
+| human_gene   | mouse_gene     | human_symbol | mouse_symbol |
+| - | - | - | - |
+| ncbigene:128 | ncbigene:11532 | ADH5         | Adh5         |
+| ncbigene:217 | ncbigene:11669 | ALDH2        | Aldh2        |
