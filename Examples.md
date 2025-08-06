@@ -4,8 +4,9 @@
 ヒトの遺伝子(NCBI Gene 217, 128)に対応する、マウスのオーソログ遺伝子を取得する
 
 ```sparql
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX taxid: <http://identifiers.org/taxonomy/>
 PREFIX ncbigene: <http://identifiers.org/ncbigene/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX orth: <http://purl.org/net/orth#>
 
